@@ -1,0 +1,1 @@
+Mutual fund software is Fully Automatic platform for IFA, RIA and Mutual Fund Distributors (MFD) to run mutual fund advisory or distribution business in India.
